@@ -72,7 +72,9 @@ paint-app/
 ├── vite.config.ts        # Vite設定
 ├── biome.json            # Biome設定
 ├── tsconfig.json         # TypeScript設定
-└── requirements.md       # 要件定義書
+├── tsconfig.node.json    # Node.js用TypeScript設定
+├── requirements.md       # 要件定義書
+└── CLAUDE.md             # Claude Code用ガイドライン
 ```
 
 ## 実装済み機能
